@@ -7,4 +7,4 @@ Dr. **Joachim Paracelsus** ist ein Warmenfelser Arzt und Erfinder, der bekannt i
 
 ## Lebenslauf
 
-Paracelsus wurde in Kuhfraß geboren. Er studiere in Milo. Zurzeit lebt er in Lubeck.
+Paracelsus wurde in Kuhfraß geboren. Er studierte in Milo. Zurzeit lebt er in Lubec.
