@@ -9,4 +9,4 @@ Sie stammt aus dem Dorf *Kuhfraß* und ist als Werbegesicht für Gänseleber bek
 
 Ihr älterer Bruder ist [Alois Kleingeist]({{ "warmenwiki/loisl" | relative_url }}).
 
-In ihrem Auge wohnt *Lotte*.
+In ihrem Auge wohnte [Lotte]({{ "warmenwiki/lotte" | relative_url }}).
